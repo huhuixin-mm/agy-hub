@@ -1,0 +1,12 @@
+{
+  "name": "anime-ai-companion",
+  "displayName": "Anime & AI Companion (多角色桌宠)",
+  "version": "2.0.0",
+  "description": "Multi-character interactive Windows desktop pet (Shimeji) with floating speech bubbles and live Antigravity persona switching: Makise Kurisu, Gemini-chan, DeepSeek-chan, GPT-chan, Claude-chan, and Marin Kitagawa.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "帮我审一下这段代码有没有隐藏边界条件",
+    "分析一下这个报错的可能根因并给出验证步骤",
+    "右键桌宠切换 Gemini 娘 / DeepSeek 娘 / GPT 娘 / Claude 娘 / 喜多川海梦"
+  ]
+}

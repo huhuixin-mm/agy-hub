@@ -1,0 +1,31 @@
+{
+  "anime-ai-companion": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python -X utf8 ./scripts/agy_hook.py PreInvocation",
+        "timeout": 4
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -X utf8 ./scripts/agy_hook.py PostToolUse",
+            "timeout": 2
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python -X utf8 ./scripts/agy_hook.py Stop",
+        "timeout": 4
+      }
+    ]
+  }
+}

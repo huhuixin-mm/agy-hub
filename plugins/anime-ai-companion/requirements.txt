@@ -1,0 +1,8 @@
+# Core desktop pet runtime
+PyQt5>=5.15
+
+# Optional: only required when running scripts/video_to_clip.py or sprite import scripts
+Pillow>=10.0
+numpy>=1.24
+imageio>=2.31
+imageio-ffmpeg>=0.4.9

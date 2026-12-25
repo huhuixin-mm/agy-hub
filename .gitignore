@@ -1,0 +1,14 @@
+# Runtime & caches
+.runtime/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

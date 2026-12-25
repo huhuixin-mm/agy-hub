@@ -1,0 +1,9 @@
+{
+  "display_name": "Anime & AI Companion Pet",
+  "description": "Multi-character transparent Windows Shimeji desktop pet with speech bubbles, 60fps smooth walk cycles, and live Antigravity persona switching.",
+  "command": "pythonw",
+  "args": [
+    "pet_app.py"
+  ],
+  "restart_policy": "on-failure"
+}
